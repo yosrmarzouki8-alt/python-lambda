@@ -5,7 +5,7 @@ from functools import reduce
 df=pd.DataFrame({"id": [1, 2, 3, 4],
       "name": ["Ali", "Mariem", "Salah", "Mohamed"],
       "age": [32, 25, 30, 19], 
-        "RevenuAnnuel": ["20000", "50000", "30000", "70000"]}
+        "RevenuAnnuel": [20000, 50000, 30000, 70000]}
 
 )
 
